@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/output.css" />
+    <title>Iniciar sesión</title>
+  </head>
+  <body class="bg-slate-200 dark:bg-slate-950">
+    <main class="min-h-screen flex items-center justify-center px-4">
+      <section
+        class="w-full max-w-lg bg-slate-50 dark:bg-slate-900 rounded-xl shadow-lg border border-slate-200 dark:border-slate-800 p-8"
+      >
+        <h1 class="text-2xl font-bold text-slate-900 dark:text-white mb-6">
+          Iniciar sesión
+        </h1>
+
+        <form class="flex flex-col gap-3" novalidate id="formLogin">
+          <div>
+            <label
+              for="email"
+              class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1"
+            >
+              Correo electrónico
+            </label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Ej. nombre@gmail.com"
+              required
+              class="w-full rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-100 dark:bg-slate-800 px-3 py-2 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+            />
+          </div>
+
+          <div>
+            <label
+              for="password"
+              class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1"
+            >
+              Contraseña
+            </label>
+            <input
+              type="password"
+              id="password"
+              name="password"
+              placeholder="Tu contraseña"
+              required
+              class="w-full rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-100 dark:bg-slate-800 px-3 py-2 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+            />
+          </div>
+
+          <p
+            id="error-login"
+            class="text-sm text-red-400"
+            aria-live="polite"
+          ></p>
+
+          <div class="mt-2">
+            <button
+              type="submit"
+              class="w-full rounded-lg cursor-pointer bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 transition-colors"
+            >
+              Entrar
+            </button>
+          </div>
+        </form>
+
+        <p class="mt-6 text-center text-sm text-slate-600 dark:text-slate-400">
+          ¿No tienes cuenta?
+          <a href="./register.html" class="text-blue-600 hover:underline"
+            >Regístrate</a
+          >
+        </p>
+
+        <p class="mt-2 text-center text-sm text-slate-600 dark:text-slate-400">
+          <a href="../index.html" class="text-blue-600 hover:underline"
+            >Volver a la página principal</a
+          >
+        </p>
+      </section>
+    </main>
+
+    <script type="module" src="../js/pagesjs/login.js"></script>
+  </body>
+</html>

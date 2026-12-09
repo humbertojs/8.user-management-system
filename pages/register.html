@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/output.css" />
+    <title>Registro de usuario</title>
+  </head>
+  <body class="bg-slate-100 dark:bg-slate-950">
+    <main class="min-h-screen flex items-center justify-center px-4">
+      <section
+        class="w-full max-w-lg bg-white dark:bg-slate-900 rounded-xl shadow-lg p-8"
+      >
+        <h1 class="text-2xl font-bold text-slate-900 dark:text-white mb-6">
+          Crear cuenta
+        </h1>
+
+        <form class="grid grid-cols-2 gap-4" novalidate id="formRegister">
+          <div>
+            <label
+              for="nombre"
+              class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1"
+            >
+              Nombre
+            </label>
+            <input
+              type="text"
+              id="nombre"
+              name="nombre"
+              placeholder="Ej. Humberto"
+              required
+              class="w-full rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-2 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+            />
+            <p
+              id="error-nombre"
+              class="mt-1 text-sm text-red-400"
+              aria-live="polite"
+            ></p>
+          </div>
+
+          <div>
+            <label
+              for="apellido"
+              class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1"
+            >
+              Apellido
+            </label>
+            <input
+              type="text"
+              id="apellido"
+              name="apellido"
+              placeholder="Ej. Centeno"
+              required
+              class="w-full rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-2 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+            />
+            <p
+              id="error-apellido"
+              class="mt-1 text-sm text-red-400"
+              aria-live="polite"
+            ></p>
+          </div>
+
+          <div class="col-span-2">
+            <label
+              for="email"
+              class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1"
+            >
+              Correo electrónico
+            </label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Ej. nombre@gmail.com"
+              required
+              class="w-full rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-2 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+            />
+            <p
+              id="error-email"
+              class="mt-1 text-sm text-red-400"
+              aria-live="polite"
+            ></p>
+          </div>
+
+          <div class="col-span-2">
+            <label
+              for="password"
+              class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1"
+            >
+              Contraseña
+            </label>
+            <input
+              type="password"
+              id="password"
+              name="password"
+              placeholder="Mínimo 8 caracteres"
+              required
+              class="w-full rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-2 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+            />
+            <p
+              id="error-password"
+              class="mt-1 text-sm text-red-400"
+              aria-live="polite"
+            ></p>
+          </div>
+
+          <div class="col-span-2">
+            <label
+              for="confirm-password"
+              class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1"
+            >
+              Confirmar contraseña
+            </label>
+            <input
+              type="password"
+              id="confirm-password"
+              name="confirm-password"
+              required
+              class="w-full rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-2 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+            />
+            <p
+              id="error-confirm-password"
+              class="mt-1 text-sm text-red-400"
+              aria-live="polite"
+            ></p>
+          </div>
+
+          <button
+            type="submit"
+            class="rounded-lg cursor-pointer bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 transition-colors"
+          >
+            Registrarme
+          </button>
+
+          <button
+            type="reset"
+            class="rounded-lg cursor-pointer border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 font-medium py-2 transition-colors"
+          >
+            Limpiar
+          </button>
+        </form>
+
+        <p class="mt-6 text-center text-sm text-slate-600 dark:text-slate-400">
+          ¿Ya tienes cuenta?
+          <a href="./login.html" class="text-blue-600 hover:underline"
+            >Iniciar sesión</a
+          >
+        </p>
+
+        <p class="mt-6 text-center text-sm text-slate-600 dark:text-slate-400">
+          <a href="../index.html" class="text-blue-600 hover:underline"
+            >Volver a la página principal</a
+          >
+        </p>
+      </section>
+    </main>
+
+    <script type="module" src="../js/pagesjs/register.js"></script>
+  </body>
+</html>

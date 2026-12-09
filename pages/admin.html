@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="../css/output.css" />
+  <title>Gestión de usuarios</title>
+</head>
+<body class="min-h-screen flex flex-col bg-slate-100 dark:bg-slate-900 text-slate-900 dark:text-slate-100">
+
+  <header class="w-full bg-white dark:bg-slate-800 border-b-2 border-slate-400 shadow px-6 py-4">
+    <div class="flex flex-wrap items-center justify-between gap-4">
+      <h1 class="text-2xl font-bold">Gestión de usuarios</h1>
+      <a href="./dashboard.html"
+         class="px-4 py-2 rounded-lg bg-slate-200 hover:bg-slate-300 dark:bg-slate-700 dark:hover:bg-slate-600 font-medium transition-colors">
+        Volver al inicio
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1 w-full p-6 grid grid-cols-1 gap-6 content-start lg:grid-cols-3">
+
+    <section class="bg-white dark:bg-slate-800 p-6 rounded-xl shadow lg:col-span-1 self-start min-w-0">
+      <h2 id="titulo-form" class="text-xl font-semibold mb-4">Crear usuario</h2>
+
+      <form id="formUsuario" novalidate class="flex flex-col gap-4">
+        <div>
+          <label for="nombre" class="block text-sm font-medium mb-1">Nombre</label>
+          <input id="nombre" type="text"
+            class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 dark:bg-slate-700" />
+          <p id="error-nombre" class="text-sm text-red-500 mt-1"></p>
+        </div>
+
+        <div>
+          <label for="apellido" class="block text-sm font-medium mb-1">Apellido</label>
+          <input id="apellido" type="text"
+            class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 dark:bg-slate-700" />
+          <p id="error-apellido" class="text-sm text-red-500 mt-1"></p>
+        </div>
+
+        <div>
+          <label for="email" class="block text-sm font-medium mb-1">Correo</label>
+          <input id="email" type="email"
+            class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 dark:bg-slate-700" />
+          <p id="error-email" class="text-sm text-red-500 mt-1"></p>
+        </div>
+
+        <div>
+          <label for="password" class="block text-sm font-medium mb-1">Contraseña</label>
+          <input id="password" type="password"
+            class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 dark:bg-slate-700" />
+          <p id="error-password" class="text-sm text-red-500 mt-1"></p>
+        </div>
+
+        <div>
+          <label for="rol" class="block text-sm font-medium mb-1">Rol</label>
+          <select id="rol"
+            class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 dark:bg-slate-700">
+            <option value="user">user</option>
+            <option value="admin">admin</option>
+          </select>
+          <p id="error-rol" class="text-sm text-red-500 mt-1"></p>
+        </div>
+
+        <p id="mensaje-exito" class="text-sm text-green-600 dark:text-green-400"></p>
+
+        <div class="flex gap-3">
+          <button id="btn-guardar" type="submit"
+            class="px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-700 text-white font-medium transition-colors cursor-pointer">
+            Crear usuario
+          </button>
+          <button id="btn-cancelar" type="button"
+            class="hidden px-4 py-2 rounded-lg bg-slate-200 hover:bg-slate-300 dark:bg-slate-700 dark:hover:bg-slate-600 font-medium transition-colors cursor-pointer">
+            Cancelar
+          </button>
+        </div>
+      </form>
+    </section>
+
+    <section class="bg-white dark:bg-slate-800 p-6 rounded-xl shadow lg:col-span-2 min-w-0">
+      <div class="flex items-center justify-between mb-4">
+        <h2 class="text-xl font-semibold">Usuarios del sistema</h2>
+        <span id="total-usuarios" class="text-sm text-slate-500 dark:text-slate-400"></span>
+      </div>
+
+      <div class="overflow-x-auto">
+        <table class="w-full min-w-45 text-center text-sm">
+          <thead>
+            <tr class="text-slate-500 dark:text-slate-400">
+              <th class="py-2 px-3"><span class="sr-only"></span></th>
+              <th class="py-2 px-3">Nombre</th>
+              <th class="py-2 px-3">Apellido</th>
+              <th class="py-2 px-3">Correo</th>
+              <th class="py-2 px-3">Rol</th>
+              <th class="py-2 px-3"></th>
+            </tr>
+          </thead>
+          <tbody id="tabla-usuarios"></tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <script type="module" src="../js/pagesjs/admin.js"></script>
+</body>
+</html>
